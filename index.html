@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <h1><u>Currency Converter</u></h1>    
+
+    <div class="container">
+        <div class="curency_calc">
+            <div class="filterTagsWrapper">
+                <div class="filter_tags"><button class="btn btn--primary ">կանխիկ</button></div>
+                <div class="filter_tags"><button class="btn btn--primary ">Անկանխիկ</button></div>
+                <div class="filter_tags"><button class="btn btn--primary ">Օնլայն</button></div>
+                <div class="filter_tags"><button class="btn btn--primary ">Քարտային</button></div>                
+            </div>
+            <div class="currencyRates__item currencyRatesHeader">
+                <div class="currencyRates__item--3"></div>
+                <div class="currencyRates__item--1">Առք</div>
+                <div class="currencyRates__item--1">Վաճառք</div>
+            </div>
+            <div class="currencyRates__item currencyRatesContent">
+                <div class="currencyRates__item--3 currencyRatesContent__image"> <img src="./images/currency-usd.svg" alt="currency-usd"> "USD"</div>
+                <div class="currencyRates__item--1">380</div>
+                <div class="currencyRates__item--1">385</div> 
+            </div>
+            <div class="currencyRates__item currencyRatesContent">
+                <div class="currencyRates__item--3 currencyRatesContent__image"> <img src="./images/currency-eur.svg" alt="currency-eur"> "EUR"</div>
+                <div class="currencyRates__item--1">410</div>
+                <div class="currencyRates__item--1">415</div> 
+            </div>
+            <div class="currencyRates__item currencyRatesContent">
+                <div class="currencyRates__item--3 currencyRatesContent__image"> <img src="./images/currency-rub.svg" alt="currency-rub"> "RUB"</div>
+                <div class="currencyRates__item--1">4.5</div>
+                <div class="currencyRates__item--1">4.8</div> 
+            </div>
+
+       
+        <div class="currencyCalculator__exchange">
+            <div class="currencyExchange">
+                <div class="currencyExchange__item">
+                    <div class="currencyExchange__label">Ունեմ</div>
+                    <select name="currency1" id="currency1">
+                        <option value="AMD">AMD</option>
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="GBP">GBP</option>
+                    </select>
+                    <div class="customDropDown__input">
+                        <input type="number" id="left" placeholder=" Enter amount in ...">
+                    </div>    
+
+                </div>
+                <div class="currencyExchange__icon">
+                    <img src="./images/inverse.svg" alt="inverse" width="24px" height="24px" id="exImge">
+                    <button type="button" id="convertBtn">Convert</button>
+                </div>
+                <div class="currencyExchange__item">
+                    <div class="currencyExchange__label">Ցանկանում եմ</div>
+                    <select name="currency2" id="currency2">
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="GBP">GBP</option>
+                        <option value="AMD">AMD</option>
+                    </select>
+                    <div class="customDropDown__input">
+                    <input type="number" id="right" placeholder=" Enter amount in ...">
+                    </div>  
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="currencyCalculator__updatedDate">
+            <h3>Թարմացված է <span id="timer"></span></h3>
+        </div>
+        
+    </div>
+
+   
+
+    <script src="./JS/main.js"></script>
+</body>
+</html>
+
+ <!-- <input type="number" id="amount" placeholder="Enter amount" /> -->
+                <!-- <select name="currency" id="currency1">
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                    <option value="GBP">GBP</option>
+                    <option value="JPY">JPY</option>
+                </select>
+                <select name="currency" id="currency2">
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                    <option value="GBP">GBP</option>
+                    <option value="JPY">JPY</option>
+                </select> -->
+
+
+        <!-- <div class="box">
+            <h2>USD</h2>
+            <input type="number" id="usd" placeholder="Enter amount in USD">
+        </div>
+
+        <div class="box">
+            <h2>EUR</h2>
+            <input type="number" id="eur" placeholder="Enter amount in EUR">
+        </div>
+
+        <div class="box">
+            <h2>GBP</h2>
+            <input type="number" id="gbp" placeholder="Enter amount in GBP">
+        </div>
+
+        <div class="box">
+            <h2>JPY</h2>
+            <input type="number" id="jpy" placeholder="Enter amount in JPY">
+        </div> -->
